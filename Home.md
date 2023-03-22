@@ -2,6 +2,8 @@
 
 Welcome to the Origins Randomiser wiki!
 
+At the moment, this only serves as a landing page and link repository.
+
 ***
 
 [![CurseForge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/curseforge_46h.png)](https://www.curseforge.com/minecraft/mc-mods/origins-randomiser)
