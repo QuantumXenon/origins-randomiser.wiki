@@ -2,7 +2,7 @@
 
 Welcome to the Origins Randomiser wiki!
 
-At the moment, this only serves as a landing page and link repository.
+Use the sidebar to browse the config options, or use the links below.
 
 ***
 
