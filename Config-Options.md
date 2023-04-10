@@ -1,0 +1,11 @@
+<br><img src="https://www.bisecthosting.com/images/CF/Origins_Randomiser/BH_NU_BANNER4.png">
+* `randomiseOrigins`: Master toggle for origin randomisation (except for first spawn)
+* `randomiserMessages`: Toggle global messages about a player's new origin
+* `randomiseCommand`: Toggle availability of the /randomise command
+* `limitCommandUses`: Toggle whether the use of /randomise is limited to a set number of times
+* `randomiseCommandUses`: Set the number of times /randomise can be used
+* `enableLives`: Toggle if players have a set number of lives before they are put in spectator mode
+* `startingLives`: Set the number of lives players start with
+* `livesBetweenRandomises`: Set the number of lives between origin randomisation
+* `sleepRandomisesOrigin`: Toggle whether sleeping randomises origin
+* `sleepsBetweenRandomises`: Set the number of sleeps between origin randomisation
