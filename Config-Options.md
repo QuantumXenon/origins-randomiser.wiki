@@ -11,5 +11,6 @@
 * `startingLives`: Set the number of lives players start with
 * `livesBetweenRandomises`: Set the number of lives between origin randomisation
 ## Other
+* `deathRandomisesOrigin`: Toggle whether dying randomises origin
 * `sleepRandomisesOrigin`: Toggle whether sleeping randomises origin
 * `sleepsBetweenRandomises`: Set the number of sleeps between origin randomisation
