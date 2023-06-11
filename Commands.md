@@ -1,5 +1,5 @@
 ## Operator Commands
-- `/set`:
+- `/set`
   - `lives [target] [number]`: Update the number of lives a player has.
   - `uses [target] [number]`: Update the number of `/randomise` uses a player has.
 - `/toggleRandomiser`: Toggle origin randomisation in-game without having to restart the server.
