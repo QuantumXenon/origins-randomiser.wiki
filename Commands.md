@@ -1,3 +1,4 @@
+<br><img src="https://www.bisecthosting.com/images/CF/Origins_Randomiser/BH_NU_BANNER5.png">
 ## Operator Commands
 - `/set`
   - `lives [target] [number]`: Update the number of lives a player has.
