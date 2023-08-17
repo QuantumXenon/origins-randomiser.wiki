@@ -9,4 +9,4 @@
 - `/toggleRandomiser`: Toggle origin randomisation in-game without, for example, having to restart a server.
 
 ## Global Commands: 
-- `/randomise`: Allows a player to randomise their origin without having to sleep/die.
+- `/randomise`: Allows a player to randomise their origin without having to die/sleep.
