@@ -6,7 +6,7 @@
 - `/set`
   - `lives [target] [number]`: Update the number of lives a player has to a given value.
   - `uses [target] [number]`: Update the number of `/randomise` uses a player has to a given value.
-- `/toggleRandomiser`: Toggle origin randomisation in-game without having to restart the server.
+- `/toggleRandomiser`: Toggle origin randomisation in-game without, for example, having to restart a server.
 
 ## Universal Commands: 
 - `/randomise`: Allows a player to randomise their origin without having to sleep/die.
