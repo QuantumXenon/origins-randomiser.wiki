@@ -8,5 +8,5 @@
   - `uses [target] [number]`: Update the number of `/randomise` uses a player has to a given value.
 - `/toggleRandomiser`: Toggle origin randomisation in-game without, for example, having to restart a server.
 
-## Universal Commands: 
+## Global Commands: 
 - `/randomise`: Allows a player to randomise their origin without having to sleep/die.
