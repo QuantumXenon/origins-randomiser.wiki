@@ -1,6 +1,7 @@
 <br><img src="https://www.bisecthosting.com/images/CF/Origins_Randomiser/BH_NU_BANNER4.png">
 ## General
 * `randomiseOrigins`: Master toggle for origin randomisation
+* `randomiseOnFirstJoin`: Toggle assigning a random origin on a player's first join
 * `randomiserMessages`: Toggle global messages about a player's new origin
 ## Command
 * `randomiseCommand`: Toggle availability of the /randomise command
