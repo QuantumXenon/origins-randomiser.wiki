@@ -3,6 +3,7 @@
 * `randomiseOrigins`: Master toggle for origin randomisation
 * `randomiseOnFirstJoin`: Toggle assigning a random origin on a player's first join
 * `randomiserMessages`: Toggle global messages about a player's new origin
+* `randomiseAllLayers`: Toggle randomisation of all layers
 ## Command
 * `randomiseCommand`: Toggle availability of the /randomise command
 * `limitCommandUses`: Toggle whether the use of /randomise is limited to a set number of times
@@ -15,3 +16,4 @@
 * `deathRandomisesOrigin`: Toggle whether dying randomises origin
 * `sleepRandomisesOrigin`: Toggle whether sleeping randomises origin
 * `sleepsBetweenRandomises`: Set the number of sleeps between origin randomisation
+* `showOriginScreenOnDeath`: Toggle showing the origin selection screen after death (only works if randomiseOrigins is disabled)
