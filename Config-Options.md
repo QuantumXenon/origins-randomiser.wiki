@@ -17,3 +17,4 @@
 * `sleepRandomisesOrigin`: Toggle whether sleeping randomises origin
 * `sleepsBetweenRandomises`: Set the number of sleeps between origin randomisation
 * `showOriginScreenOnDeath`: Toggle showing the origin selection screen after death (only works if randomiseOrigins is disabled)
+* `resetToHumanOrigin`: Set a player's origins:origin to origins:human instead of a random one whenever randomization occurs (leaves other layers untouched)
